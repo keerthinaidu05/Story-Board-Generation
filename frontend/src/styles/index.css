@@ -1,0 +1,75 @@
+@tailwind base;
+
+@tailwind components;
+
+@tailwind utilities;
+
+
+
+@layer base {
+
+  html {
+
+    scroll-behavior: smooth;
+
+  }
+
+  body {
+
+    @apply min-h-screen bg-slate-950 text-slate-100 antialiased;
+
+    font-family: 'DM Sans', system-ui, sans-serif;
+
+    background-image:
+
+      radial-gradient(ellipse 90% 55% at 50% -15%, rgba(99, 102, 241, 0.22), transparent 55%),
+
+      radial-gradient(ellipse 70% 45% at 100% 0%, rgba(14, 165, 233, 0.1), transparent 50%),
+
+      radial-gradient(ellipse 50% 35% at 0% 100%, rgba(168, 85, 247, 0.08), transparent 45%);
+
+    background-attachment: fixed;
+
+  }
+
+}
+
+
+
+@layer components {
+
+  .app-card {
+
+    @apply rounded-2xl border border-slate-700/70 bg-slate-900/60 shadow-lg shadow-black/25 backdrop-blur-md;
+
+  }
+
+  .app-input {
+
+    @apply w-full rounded-xl border border-slate-600/70 bg-slate-950/70 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500
+
+      transition focus:border-indigo-400/80 focus:outline-none focus:ring-2 focus:ring-indigo-500/35;
+
+  }
+
+  .app-label {
+
+    @apply text-xs font-semibold uppercase tracking-wide text-slate-400;
+
+  }
+
+  .style-pill-active {
+
+    @apply border-indigo-400 bg-indigo-500/20 text-indigo-100 shadow-glow;
+
+  }
+
+  .style-pill-idle {
+
+    @apply border-slate-600/80 bg-slate-950/50 text-slate-300 hover:border-slate-500 hover:bg-slate-800/80;
+
+  }
+
+}
+
+
